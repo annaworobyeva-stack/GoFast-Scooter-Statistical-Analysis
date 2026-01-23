@@ -47,15 +47,6 @@ The analysis covers data preprocessing, exploratory data analysis (EDA), dataset
 
 > The repository also includes `users_go_en.csv` (an English-labeled version of the users table).
 
-## Repository Contents
-├── GoFast_Scooter_Statistical_Analysis_en.ipynb
-├── GoFast_Scooter_Statistical_Analysis_rus.ipynb
-├── rides_go.csv
-├── subscriptions_go.csv
-├── users_go.csv
-├── users_go_en.csv
-└── README.md
-
 ## Tech Stack
 - Python
 - pandas, numpy
