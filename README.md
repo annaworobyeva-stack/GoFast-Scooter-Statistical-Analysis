@@ -53,10 +53,3 @@ The analysis covers data preprocessing, exploratory data analysis (EDA), dataset
 - matplotlib (visualization)
 - scipy.stats (hypothesis testing)
 
-## How to Run
-### Option 1: Run locally
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/annaworobyeva-stack/GoFast-Scooter-Statistical-Analysis.git
-   cd GoFast-Scooter-Statistical-Analysis
-   
